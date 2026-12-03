@@ -33,11 +33,15 @@ function App() {
 
   }
 
-  const handleRemoveRepo = (id) => {
-    console.log('Removendo registro', id);
+  // const handleRemoveRepo = (id) => {
+  //   console.log('Removendo registro', id);
 
-    // utilizar filter.
-  }
+  //   // utilizar filter.
+  // }
+
+  const handleRemoveRepo = (id) => {
+    setRepos((prev) => prev.filter((repo) => repo.id !== id));
+  };
 
 
   return (
